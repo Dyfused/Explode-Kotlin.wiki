@@ -54,7 +54,7 @@ java -jar rena-xxx.jar dynamite-charts-repository/rena_index_list -ig -m
 <!-- TODO：把修改 global-meta 的教程贴在这里 -->
 你需要使用工具将客户端的后端和资源服务器改为你的服务器的地址，包含协议（schema）和端口（port）。
 
-例如我的服务器 IP 绑定到了域名 `explode.taskeren.cn` 上，后端默认使用 `10433` 端口，则我们需要把如下字段修改。
+例如我的服务器 IP 绑定到了域名 `explode.taskeren.cn` 上，后端默认使用 `10443` 端口，则我们需要把如下字段修改。
 
 | 原字段内容 | 修改后字段内容 |
 | :-: | :-: |
