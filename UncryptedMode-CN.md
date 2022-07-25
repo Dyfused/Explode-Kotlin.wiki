@@ -18,3 +18,14 @@ unencrypted {
 ## 导入
 
 修改后，你可以使用 `composer-client` 导入谱面。
+
+## 客户端修改
+
+你需要在原来的基础上再将如下几项修改：
+
+| 原字段内容 | 修改后字段内容 |
+| :-: | :-: |
+| `a.mp3.rnx` | `a.mp3` |
+| `b.mp3.rnx` | `b.mp3` |
+| `c.jpg.rnx` | `c.jpg` |
+| `.xml.rnx` | `.xml` |
